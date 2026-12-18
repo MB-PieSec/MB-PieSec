@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2EA043&center=true&vCenter=true&width=680&height=40&lines=Backend+developer+building+automation+tools;Node.js+%2B+TypeScript%2C+mostly;CLIs%2C+scrapers+and+self-hosted+systems;Currently+building+SteadiPie" alt="Backend developer building automation tools in Node.js and TypeScript" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2EA043&center=true&vCenter=true&width=680&height=40&lines=Backend+developer+building+automation+tools;Node.js+%2B+TypeScript%2C+mostly;CLIs%2C+scrapers+and+self-hosted+systems" alt="Backend developer building automation tools in Node.js and TypeScript" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 ### About me
 
 <p align="center">
-  <img src="assets/about-terminal.svg" alt="Fastfetch-style summary: Pie, backend developer on Linux, building SteadiPie. Languages TypeScript, JavaScript, Python and C; databases PostgreSQL, MySQL, MongoDB and SQLite." width="100%" />
+  <img src="assets/about-terminal.svg" alt="Fastfetch-style summary: Pie, backend developer on Linux. Languages TypeScript, JavaScript, Python and C; databases PostgreSQL, MySQL, MongoDB and SQLite." width="100%" />
 </p>
 
 Self-taught developer who likes taking repetitive, manual work — job hunting, downloading, network checks, backups — and turning it into reliable software that runs on its own. I care about the unglamorous parts: retries, caching, failure handling, tests, and clear docs.
@@ -24,7 +24,7 @@ Self-taught developer who likes taking repetitive, manual work — job hunting, 
 
 | | |
 |---|---|
-| **[🥧 SteadiPie](https://github.com/MB-PieSec/SteadiPie)** — Linux-first app that keeps your online identity consistent behind a VPN: kill switch, DNS/WebRTC leak protection, and timezone, locale, and fingerprint alignment. *In active development.*<br>`C` · `CMake` · `Linux` · `Browser extension` | **[🧑‍💼 JobWright](https://github.com/MB-PieSec/JobWright)** — Self-hosted CLI + web dashboard that parses your resume, scores job postings with an LLM, and auto-applies to the ones that fit.<br>`TypeScript` · `Fastify` · `React` · `SQLite` · `Puppeteer` · `Vitest` |
+| **[🥧 SteadiPie](https://github.com/MB-PieSec/SteadiPie)** — Linux-first app that keeps your online identity consistent behind a VPN: kill switch, DNS/WebRTC leak protection, and timezone, locale, and fingerprint alignment.<br>`C` · `CMake` · `Linux` · `Browser extension` | **[🧑‍💼 JobWright](https://github.com/MB-PieSec/JobWright)** — Self-hosted CLI + web dashboard that parses your resume, scores job postings with an LLM, and auto-applies to the ones that fit.<br>`TypeScript` · `Fastify` · `React` · `SQLite` · `Puppeteer` · `Vitest` |
 | **[📡 Reality-SNI-Scanner](https://github.com/MB-PieSec/Reality-SNI-Scanner)** — Discovers and ranks TLS-ready SNI candidates for Xray Reality, with offline-first domain sourcing and real TLS probes.<br>`TypeScript` · `Node.js` | **[🐱 meowdler](https://github.com/MB-PieSec/meowdler)** — Catppuccin-themed desktop downloader for YouTube, X, and Instagram.<br>`TypeScript` · `Electron` · `React` · `yt-dlp` · `ffmpeg` |
 
 ### What I build
