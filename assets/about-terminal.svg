@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="505" viewBox="0 0 920 505" role="img" aria-labelledby="title desc">
+<title id="title">About Pie — fastfetch</title>
+<desc id="desc">Fastfetch-style summary: Pie, backend developer on Linux. Languages TypeScript, JavaScript, Python and C. Backend Node.js and Express. Databases PostgreSQL, MySQL, MongoDB and SQLite. Currently building SteadiPie.</desc>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.label{fill:#89b4fa;font-weight:700}.value{fill:#cdd6f4}.dim{fill:#a6adc8}
+.logo{fill:#a6e3a1;font-weight:700}.word{fill:#89b4fa;font-weight:700}
+.user{fill:#a6e3a1;font-weight:700}.host{fill:#89b4fa;font-weight:700}
+</style>
+<rect x="1" y="1" width="918" height="503" rx="14" fill="#1e1e2e" stroke="#313244" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14-14 h890 a14 14 0 0 1 14 14 v31 h-918 z" fill="#181825"/>
+<line x1="1" y1="46" x2="919" y2="46" stroke="#313244"/>
+<circle cx="30" cy="23" r="7" fill="#f38ba8"/>
+<circle cx="54" cy="23" r="7" fill="#f9e2af"/>
+<circle cx="78" cy="23" r="7" fill="#a6e3a1"/>
+<text class="mono dim" x="460" y="29" text-anchor="middle" font-size="15">pie@linux: ~ — fastfetch</text>
+<text class="mono logo" x="42" y="118" font-size="27" xml:space="preserve">        .--.        </text>
+<text class="mono logo" x="42" y="151" font-size="27" xml:space="preserve">       |o_o |       </text>
+<text class="mono logo" x="42" y="184" font-size="27" xml:space="preserve">       |:_/ |       </text>
+<text class="mono logo" x="42" y="217" font-size="27" xml:space="preserve">      //   \ \      </text>
+<text class="mono logo" x="42" y="250" font-size="27" xml:space="preserve">     (|     | )     </text>
+<text class="mono logo" x="42" y="283" font-size="27" xml:space="preserve">    /&#x27;\_   _/`\     </text>
+<text class="mono logo" x="42" y="316" font-size="27" xml:space="preserve">    \___)=(___/     </text>
+<text class="mono word" x="58" y="367" font-size="24" xml:space="preserve">  ____  _        </text>
+<text class="mono word" x="58" y="396" font-size="24" xml:space="preserve"> |  _ \(_) ___   </text>
+<text class="mono word" x="58" y="425" font-size="24" xml:space="preserve"> | |_) | |/ _ \  </text>
+<text class="mono word" x="58" y="454" font-size="24" xml:space="preserve"> |  __/| |  __/  </text>
+<text class="mono word" x="58" y="483" font-size="24" xml:space="preserve"> |_|   |_|\___|  </text>
+<text class="mono" x="355" y="92" font-size="20"><tspan class="user">pie</tspan><tspan class="value">@</tspan><tspan class="host">linux</tspan></text>
+<text class="mono dim" x="355" y="118" font-size="18">-----------------</text>
+<text class="mono" x="355" y="147" font-size="18"><tspan class="label">OS:</tspan><tspan class="value"> Linux</tspan></text>
+<text class="mono" x="355" y="176" font-size="18"><tspan class="label">Role:</tspan><tspan class="value"> Backend Developer</tspan></text>
+<text class="mono" x="355" y="205" font-size="18"><tspan class="label">Focus:</tspan><tspan class="value"> Automation · CLIs · Scrapers</tspan></text>
+<text class="mono" x="355" y="234" font-size="18"><tspan class="label">Shell:</tspan><tspan class="value"> Bash</tspan></text>
+<text class="mono" x="355" y="263" font-size="18"><tspan class="label">Languages:</tspan><tspan class="value"> TypeScript · JavaScript · Python · C</tspan></text>
+<text class="mono" x="355" y="292" font-size="18"><tspan class="label">Backend:</tspan><tspan class="value"> Node.js · Express</tspan></text>
+<text class="mono" x="355" y="321" font-size="18"><tspan class="label">Databases:</tspan><tspan class="value"> PostgreSQL · MySQL · MongoDB · SQLite</tspan></text>
+<text class="mono" x="355" y="350" font-size="18"><tspan class="label">Building:</tspan><tspan class="value"> SteadiPie — Linux-first IP-consistency</tspan></text>
+<text class="mono" x="355" y="379" font-size="18"><tspan class="label">GitHub:</tspan><tspan class="value"> MB-PieSec · since Feb 2024</tspan></text>
+<text class="mono" x="355" y="408" font-size="18"><tspan class="label">Theme:</tspan><tspan class="value"> Catppuccin Mocha</tspan></text>
+<text class="mono" x="355" y="437" font-size="18"><tspan class="label">Philosophy:</tspan><tspan class="value"> &quot;If I do it twice, I automate it.&quot;</tspan></text>
+<rect x="355" y="461" width="34" height="18" fill="#f38ba8"/>
+<rect x="389" y="461" width="34" height="18" fill="#fab387"/>
+<rect x="423" y="461" width="34" height="18" fill="#f9e2af"/>
+<rect x="457" y="461" width="34" height="18" fill="#a6e3a1"/>
+<rect x="491" y="461" width="34" height="18" fill="#94e2d5"/>
+<rect x="525" y="461" width="34" height="18" fill="#89dceb"/>
+<rect x="559" y="461" width="34" height="18" fill="#89b4fa"/>
+<rect x="593" y="461" width="34" height="18" fill="#cba6f7"/>
+</svg>
