@@ -15,7 +15,7 @@
 ### About me
 
 <p align="center">
-  <img src="assets/about-terminal.svg" alt="Fastfetch-style summary: Pie, backend developer on Linux. Languages TypeScript, JavaScript, Python and C; databases PostgreSQL, MySQL, MongoDB and SQLite." width="100%" />
+  <img src="assets/about-terminal.svg" alt="Fastfetch-style summary with ASCII art of Pie's profile picture: Pie, backend developer on Linux. Languages TypeScript, JavaScript, Python and C; databases PostgreSQL, MySQL, MongoDB and SQLite." width="100%" />
 </p>
 
 Self-taught developer who likes taking repetitive, manual work — job hunting, downloading, network checks, backups — and turning it into reliable software that runs on its own. I care about the unglamorous parts: retries, caching, failure handling, tests, and clear docs.
